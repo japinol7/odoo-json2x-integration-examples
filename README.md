@@ -4,7 +4,7 @@
     and added them as dependencies.
 <br>
 
-	version: 0.0.3
+	version: 0.0.4
 	author: Joan A. Pinol
 	author_nickname: japinol
 	author_gitHub: japinol7
@@ -12,7 +12,7 @@
 <br>
 
 	Dependencies:
-      * git+https://github.com/japinol7/odoo-json2x.git@v0.0.2
+      * git+https://github.com/japinol7/odoo-json2x.git@v0.0.3
 	Python requires: 3.14 or greater.
     Tested against Odoo 19.0 CE.
 <br>
